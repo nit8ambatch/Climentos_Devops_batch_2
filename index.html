@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hemanth Training Institute</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Tech Academy</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <h1>Build Your Future With Technology</h1>
+
+        <p>
+            Learn AWS, DevOps, AI/ML, Python and Java
+            with real-time projects and expert trainers.
+        </p>
+
+        <a href="#courses" class="btn">Explore Courses</a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2>About Our Institute</h2>
+
+        <p>
+            We provide professional IT training with
+            practical sessions, real-time projects,
+            interview preparation and career guidance.
+        </p>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="section">
+        <h2>Our Popular Courses</h2>
+
+        <div class="course-container">
+
+            <div class="course-card">
+                <h3>AWS Cloud</h3>
+                <p>Learn EC2, VPC, IAM, S3 and Cloud Services.</p>
+            </div>
+
+            <div class="course-card">
+                <h3>DevOps</h3>
+                <p>Learn Linux, Git, Jenkins, Docker and Kubernetes.</p>
+            </div>
+
+            <div class="course-card">
+                <h3>AI & ML</h3>
+                <p>Learn Python, Machine Learning and AI concepts.</p>
+            </div>
+
+            <div class="course-card">
+                <h3>Python</h3>
+                <p>Learn Python programming with practical projects.</p>
+            </div>
+
+            <div class="course-card">
+                <h3>Java</h3>
+                <p>Learn Core Java and application development.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <h2>Contact Us</h2>
+
+        <form id="contactForm">
+            <input type="text" id="name"
+                placeholder="Your Name" required>
+
+            <input type="email" id="email"
+                placeholder="Your Email" required>
+
+            <input type="tel" id="phone"
+                placeholder="Your Phone Number" required>
+
+            <select id="course" required>
+                <option value="">Select Course</option>
+                <option>AWS Cloud</option>
+                <option>DevOps</option>
+                <option>AI & ML</option>
+                <option>Python</option>
+                <option>Java</option>
+            </select>
+
+            <button type="submit">Submit Enquiry</button>
+        </form>
+
+        <p id="message"></p>
+    </section>
+
+    <footer>
+        <p>© 2026 Tech Academy. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
