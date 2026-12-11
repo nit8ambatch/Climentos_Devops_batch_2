@@ -1,0 +1,25 @@
+
+const form = document.getElementById("contactForm");
+
+form.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const phone = document.getElementById("phone").value;
+    const course = document.getElementById("course").value;
+
+    if (phone.length < 10) {
+        alert("Please enter a valid phone number.");
+        return;
+    }
+
+    document.getElementById("message").innerText =
+        "Thank you " + name +
+        "! Your enquiry for " + course +
+        " has been received.";
+
+    form.reset();
+
+});
